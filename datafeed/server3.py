@@ -237,6 +237,8 @@ def run(routes, host='0.0.0.0', port=8080):
     print('HTTP server started on port 8080')
     while True:
         from time import sleep
+import utils.transport
+import utils.session
         sleep(1)
     server.shutdown()
     server.start()
